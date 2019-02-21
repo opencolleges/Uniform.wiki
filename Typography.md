@@ -364,7 +364,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h4-default.png|height=134px]]
+[[/assets/typography/h4-default.png|height=66px]]
 
 #### React usage
 
@@ -382,7 +382,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h4-center.png|height=134px]]
+[[/assets/typography/h4-center.png|height=66px]]
 
 #### React usage
 
@@ -400,7 +400,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h4-right.png|height=134px]]
+[[/assets/typography/h4-right.png|height=66px]]
 
 #### React usage
 
@@ -418,7 +418,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h4-reversed.png|height=198px]]
+[[/assets/typography/h4-reversed.png|height=99px]]
 
 ### Heading 5
 
@@ -430,7 +430,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h5-default.png|height=134px]]
+[[/assets/typography/h5-default.png|height=66px]]
 
 #### Output
 
@@ -454,7 +454,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h5-center.png|height=134px]]
+[[/assets/typography/h5-center.png|height=66px]]
 
 #### React usage
 
@@ -472,7 +472,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h5-right.png|height=134px]]
+[[/assets/typography/h5-right.png|height=66px]]
 
 #### React usage
 
@@ -490,7 +490,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h5-reversed.png|height=198px]]
+[[/assets/typography/h5-reversed.png|height=99px]]
 
 ### Heading 6
 
@@ -508,7 +508,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h6-default.png|height=134px]]
+[[/assets/typography/h6-default.png|height=61px]]
 
 #### React usage
 
@@ -526,7 +526,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h6-center.png|height=134px]]
+[[/assets/typography/h6-center.png|height=61px]]
 
 #### React usage
 
@@ -544,7 +544,7 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h6-right.png|height=134px]]
+[[/assets/typography/h6-right.png|height=61px]]
 
 #### React usage
 
@@ -562,4 +562,4 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 #### Example
 
-[[/assets/typography/h6-reversed.png|height=198px]]
+[[/assets/typography/h6-reversed.png|height=99px]]
