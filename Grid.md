@@ -37,8 +37,6 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 
 ### OCGridItem
 
-[[/assets/grid/item-1.png|height=75px]]
-
 #### Declaration
 
 ```jsx
@@ -51,7 +49,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-1"></div>
 ```
 
-[[/assets/grid/item-2.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-1.png|height=75px]]
 
 #### Declaration
 
@@ -65,7 +65,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-2"></div>
 ```
 
-[[/assets/grid/item-3.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-2.png|height=75px]]
 
 #### Declaration
 
@@ -79,7 +81,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-3"></div>
 ```
 
-[[/assets/grid/item-4.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-3.png|height=75px]]
 
 #### Declaration
 
@@ -93,7 +97,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-4"></div>
 ```
 
-[[/assets/grid/item-5.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-4.png|height=75px]]
 
 #### Declaration
 
@@ -107,7 +113,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-5"></div>
 ```
 
-[[/assets/grid/item-6.png|height=75px]]
+####Example
+
+[[/assets/grid/item-5.png|height=75px]]
 
 #### Declaration
 
@@ -121,7 +129,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-6"></div>
 ```
 
-[[/assets/grid/item-7.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-6.png|height=75px]]
 
 #### Declaration
 
@@ -135,7 +145,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-7"></div>
 ```
 
-[[/assets/grid/item-8.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-7.png|height=75px]]
 
 #### Declaration
 
@@ -149,7 +161,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-8"></div>
 ```
 
-[[/assets/grid/item-9.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-8.png|height=75px]]
 
 #### Declaration
 
@@ -163,7 +177,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-9"></div>
 ```
 
-[[/assets/grid/item-10.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-9.png|height=75px]]
 
 #### Declaration
 
@@ -177,7 +193,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-10"></div>
 ```
 
-[[/assets/grid/item-11.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-10.png|height=75px]]
 
 #### Declaration
 
@@ -191,7 +209,9 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-11"></div>
 ```
 
-[[/assets/grid/item-12.png|height=75px]]
+#### Example
+
+[[/assets/grid/item-11.png|height=75px]]
 
 #### Declaration
 
@@ -205,9 +225,11 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-12"></div>
 ```
 
-### Default grid
+#### Example
 
-[[/assets/grid/default.png|height=543px]]
+[[/assets/grid/item-12.png|height=75px]]
+
+### Default grid
 
 #### Declaration
 
@@ -271,9 +293,11 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 </div>
 ```
 
-### Grid with fixed gutters
+#### Example
 
-[[/assets/grid/gutter-fixed.png|height=747px]]
+[[/assets/grid/default.png|height=543px]]
+
+### Grid with fixed gutters
 
 #### Declaration
 
@@ -289,9 +313,11 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 </div>
 ```
 
-### Grid with fixed horizontal gutters
+#### Example
 
-[[/assets/grid/gutter-x-fixed.png|height=543px]]
+[[/assets/grid/gutter-fixed.png|height=747px]]
+
+### Grid with fixed horizontal gutters
 
 #### Declaration
 
@@ -307,9 +333,11 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 </div>
 ```
 
-### Grid with fixed vertical gutters
+#### Example
 
-[[/assets/grid/gutter-y-fixed.png|height=747px]]
+[[/assets/grid/gutter-x-fixed.png|height=543px]]
+
+### Grid with fixed vertical gutters
 
 #### Declaration
 
@@ -325,9 +353,11 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 </div>
 ```
 
-### Grid with adaptive gutters
+#### Example
 
-[[/assets/grid/gutter-adaptive.png|height=843px]]
+[[/assets/grid/gutter-y-fixed.png|height=747px]]
+
+### Grid with adaptive gutters
 
 #### Declaration
 
@@ -343,9 +373,11 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 </div>
 ```
 
-### Grid with adaptive horizontal gutters
+#### Example
 
-[[/assets/grid/gutter-x-adaptive.png|height=543px]]
+[[/assets/grid/gutter-adaptive.png|height=843px]]
+
+### Grid with adaptive horizontal gutters
 
 #### Declaration
 
@@ -361,9 +393,11 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 </div>
 ```
 
-### Grid with adaptive vertical gutters
+#### Example
 
-[[/assets/grid/gutter-y-adaptive.png|height=843px]]
+[[/assets/grid/gutter-x-adaptive.png|height=543px]]
+
+### Grid with adaptive vertical gutters
 
 #### Declaration
 
@@ -379,9 +413,11 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 </div>
 ```
 
-### Nested grids
+#### Example
 
-[[/assets/grid/nested.png|height=243px]]
+[[/assets/grid/gutter-y-adaptive.png|height=843px]]
+
+### Nested grids
 
 #### Declaration
 
@@ -436,3 +472,7 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
   </div>
 </div>
 ```
+
+#### Example
+
+[[/assets/grid/nested.png|height=243px]]
