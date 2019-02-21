@@ -563,3 +563,65 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 #### Example
 
 [[/assets/typography/h6-reversed.png|height=99px]]
+
+### Paragraph
+
+#### React usage
+
+```jsx
+<OCBodyCopy>Paragraph</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<p class="oc-p">Paragraph</p>
+```
+#### Example
+
+[[/assets/typography/p-default.png|height=61px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy modifiers="p--center">Paragraph</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<p class="oc-p oc-p--center">Paragraph</p>
+```
+#### Example
+
+[[/assets/typography/p-center.png|height=61px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy modifiers="p--right">Paragraph</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<p class="oc-p oc-p--right">Paragraph</p>
+```
+#### Example
+
+[[/assets/typography/p-right.png|height=61px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy modifiers="p--reversed">Paragraph</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<p class="oc-p oc-p--reversed">Paragraph</p>
+```
+#### Example
+
+[[/assets/typography/p-reversed.png|height=99px]]
