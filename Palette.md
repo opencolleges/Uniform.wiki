@@ -106,10 +106,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                             Swatch                             | Name      | rgb()                 | #hex      |
-| :------------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/charcoal-swatch.png \| height=16px]]     | `base`    | `rgb(28, 28, 28)`     | `#1c1c1c` |
-| [[/assets/palette/charcoal-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.89)` | n/a       |
+|                               Swatch                               | Name          | rgb()                 | #hex      |
+| :----------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/charcoal-swatch.png \| height=16px]]       | `base`        | `rgb(28, 28, 28)`     | `#1c1c1c` |
+| [[/assets/palette/charcoal-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.89)` | n/a       |
 
 ### Gunmetal
 
@@ -117,10 +117,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                             Swatch                             | Name      | rgb()                 | #hex      |
-| :------------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/gunmetal-swatch.png \| height=16px]]     | `base`    | `rgb(115, 115, 115)`  | `#737373` |
-| [[/assets/palette/gunmetal-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.55)` | n/a       |
+|                               Swatch                               | Name          | rgb()                 | #hex      |
+| :----------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/gunmetal-swatch.png \| height=16px]]       | `base`        | `rgb(115, 115, 115)`  | `#737373` |
+| [[/assets/palette/gunmetal-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.55)` | n/a       |
 
 ### Hurricane
 
@@ -128,10 +128,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                             Swatch                              | Name      | rgb()                 | #hex      |
-| :-------------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/hurricane-swatch.png \| height=16px]]     | `base`    | `rgb(168, 168, 168)`  | `#a8a8a8` |
-| [[/assets/palette/hurricane-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.34)` | n/a       |
+|                               Swatch                                | Name          | rgb()                 | #hex      |
+| :-----------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/hurricane-swatch.png \| height=16px]]       | `base`        | `rgb(168, 168, 168)`  | `#a8a8a8` |
+| [[/assets/palette/hurricane-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.34)` | n/a       |
 
 ### Fossil
 
@@ -139,10 +139,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                            Swatch                            | Name      | rgb()                 | #hex      |
-| :----------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/fossil-swatch.png \| height=16px]]     | `base`    | `rgb(201, 201, 201)`  | `#c9c9c9` |
-| [[/assets/palette/fossil-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.21)` | n/a       |
+|                              Swatch                              | Name          | rgb()                 | #hex      |
+| :--------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/fossil-swatch.png \| height=16px]]       | `base`        | `rgb(201, 201, 201)`  | `#c9c9c9` |
+| [[/assets/palette/fossil-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.21)` | n/a       |
 
 ### Alto
 
@@ -150,10 +150,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                           Swatch                           | Name      | rgb()                 | #hex      |
-| :--------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/alto-swatch.png \| height=16px]]     | `base`    | `rgb(222, 222, 222)`  | `#dedede` |
-| [[/assets/palette/alto-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.13)` | n/a       |
+|                             Swatch                             | Name          | rgb()                 | #hex      |
+| :------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/alto-swatch.png \| height=16px]]       | `base`        | `rgb(222, 222, 222)`  | `#dedede` |
+| [[/assets/palette/alto-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.13)` | n/a       |
 
 ### Gallery
 
@@ -161,10 +161,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                            Swatch                             | Name      | rgb()                 | #hex      |
-| :-----------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/gallery-swatch.png \| height=16px]]     | `base`    | `rgb(235, 235, 235)`  | `#ebebeb` |
-| [[/assets/palette/gallery-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.08)` | n/a       |
+|                              Swatch                               | Name          | rgb()                 | #hex      |
+| :---------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/gallery-swatch.png \| height=16px]]       | `base`        | `rgb(235, 235, 235)`  | `#ebebeb` |
+| [[/assets/palette/gallery-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.08)` | n/a       |
 
 ### Concrete
 
@@ -172,10 +172,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                             Swatch                             | Name      | rgb()                 | #hex      |
-| :------------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/concrete-swatch.png \| height=16px]]     | `base`    | `rgb(242, 242, 242)`  | `#f2f2f2` |
-| [[/assets/palette/concrete-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.05)` | n/a       |
+|                               Swatch                               | Name          | rgb()                 | #hex      |
+| :----------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/concrete-swatch.png \| height=16px]]       | `base`        | `rgb(242, 242, 242)`  | `#f2f2f2` |
+| [[/assets/palette/concrete-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.05)` | n/a       |
 
 ### Cotton
 
@@ -183,10 +183,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                            Swatch                            | Name      | rgb()                 | #hex      |
-| :----------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/cotton-swatch.png \| height=16px]]     | `base`    | `rgb(247, 247, 247)`  | `#f7f7f7` |
-| [[/assets/palette/cotton-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.03)` | n/a       |
+|                              Swatch                              | Name          | rgb()                 | #hex      |
+| :--------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/cotton-swatch.png \| height=16px]]       | `base`        | `rgb(247, 247, 247)`  | `#f7f7f7` |
+| [[/assets/palette/cotton-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.03)` | n/a       |
 
 ### Powder
 
@@ -194,10 +194,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                            Swatch                            | Name      | rgb()                 | #hex      |
-| :----------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/powder-swatch.png \| height=16px]]     | `base`    | `rgb(250, 250, 250)`  | `#fafafa` |
-| [[/assets/palette/powder-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.02)` | n/a       |
+|                              Swatch                              | Name          | rgb()                 | #hex      |
+| :--------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/powder-swatch.png \| height=16px]]       | `base`        | `rgb(250, 250, 250)`  | `#fafafa` |
+| [[/assets/palette/powder-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.02)` | n/a       |
 
 ### Daisy
 
@@ -205,10 +205,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                           Swatch                            | Name      | rgb()                 | #hex      |
-| :---------------------------------------------------------: | :-------- | :-------------------- | :-------- |
-|     [[/assets/palette/daisy-swatch.png \| height=16px]]     | `base`    | `rgb(252, 252, 252)`  | `#fcfcfc` |
-| [[/assets/palette/daisy-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0.01)` | n/a       |
+|                             Swatch                              | Name          | rgb()                 | #hex      |
+| :-------------------------------------------------------------: | :------------ | :-------------------- | :-------- |
+|       [[/assets/palette/daisy-swatch.png \| height=16px]]       | `base`        | `rgb(252, 252, 252)`  | `#fcfcfc` |
+| [[/assets/palette/daisy-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0.01)` | n/a       |
 
 ### Blizzard
 
@@ -216,10 +216,10 @@ Resources pertaining to the OpenSpace brand palette:
 
 #### Values
 
-|                             Swatch                             | Name      | rgb()                | #hex   |
-| :------------------------------------------------------------: | :-------- | :------------------- | :----- |
-|     [[/assets/palette/blizzard-swatch.png \| height=16px]]     | `base`    | `rgb(255, 255, 255)` | `#fff` |
-| [[/assets/palette/blizzard-overlay-swatch.png \| height=16px]] | `overlay` | `rgba(0, 0, 0, 0)`   | n/a    |
+|                               Swatch                               | Name          | rgb()                | #hex   |
+| :----------------------------------------------------------------: | :------------ | :------------------- | :----- |
+|       [[/assets/palette/blizzard-swatch.png \| height=16px]]       | `base`        | `rgb(255, 255, 255)` | `#fff` |
+| [[/assets/palette/blizzard-transparent-swatch.png \| height=16px]] | `transparent` | `rgba(0, 0, 0, 0)`   | n/a    |
 
 ### Example usage
 
@@ -229,10 +229,10 @@ Resources pertaining to the OpenSpace brand palette:
   color: palette(charcoal);
 }
 .bar {
-  border-color: palette(alto, overlay);
+  border-color: palette(alto, transparent);
 }
 .baz {
-  background-color: palette(powder, overlay);
+  background-color: palette(powder, transparent);
 }
 ```
 

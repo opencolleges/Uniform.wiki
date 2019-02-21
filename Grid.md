@@ -5,46 +5,205 @@
 
 # Grid
 
-The Open Colleges grid system is a 12 column grid. Designed to work within the bounds of an 8px grid.
+The Open Colleges grid is a flexible 12 column grid system. Designed to adhere to an underlying 8px grid.
+
+To use the grid, you will need to import two components:
+
+- `<OCGrid />`
+- `<OCGridItem />`
+
+Below are the prop tables for both:
 
 ## Props
+
+### OCGridItem
+
+| Name        | Type     | Arguments                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | Required |
+| :---------- | :------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------: |
+| `modifiers` | `string` | `grid__item--s-1`, `grid__item--s-2`, `grid__item--s-3`, `grid__item--s-4`, `grid__item--s-5`, `grid__item--s-6`, `grid__item--s-7`, `grid__item--s-8`, `grid__item--s-9`, `grid__item--s-10`, `grid__item--s-11`, `grid__item--s-12`, `grid__item--m-1`,`grid__item--m-2`, `grid__item--m-3`, `grid__item--m-4`, `grid__item--m-5`, `grid__item--m-6`, `grid__item--m-7`, `grid__item--m-8`, `grid__item--m-9`, `grid__item--m-10`, `grid__item--m-11`, `grid__item--m-12`, `grid__item--l-1`, `grid__item--l-2`, `grid__item--l-3`, `grid__item--l-4`, `grid__item--l-5`, `grid__item--l-6`, `grid__item--l-7`, `grid__item--l-8`, `grid__item--l-9`, `grid__item--l-10`, `grid__item--l-11`, `grid__item--l-12` |    -     |
+| `children`  | `node`   | -                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |    ✓     |
+
+### OCGrid
 
 | Name        | Type     | Arguments                                                                                                                                           | Required |
 | :---------- | :------- | :-------------------------------------------------------------------------------------------------------------------------------------------------- | :------: |
 | `tag`       | `string` | `div`, `section`                                                                                                                                    |    -     |
 | `modifiers` | `string` | `grid--gutter-fixed`, `grid--gutter-x-fixed`, `grid--gutter-y-fixed`, `grid--gutter-adaptive`, `grid--gutter-x-adaptive`, `grid--gutter-y-adaptive` |    -     |
-| `children`  | `string` | Free-form                                                                                                                                           |    ✓     |
-
-| Name        | Type     | Arguments                                                  | Required |
-| :---------- | :------- | :--------------------------------------------------------- | :------: |
-| `modifiers` | `string` | `grid__item--s-12`, `grid__item--m-12`, `grid__item--l-12` |    -     |
-| `children`  | `string` | Free-form                                                  |    ✓     |
+| `children`  | `node`   | -                                                                                                                                                   |    ✓     |
 
 ## Usage
 
+Grid items can be controlled across contexts with the use of classes. Assigning `grid__item--s-12`, `grid__item--m-6` and `grid__item--l-4` to a grid item would ensure it spanned 12 columns in a mobile context, six columns in a tablet context and four columns in a desktop context.
+
+### OCGridItem
+
 [[/assets/grid/item-1.png|height=75px]]
+
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-1" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-1"></div>
+```
 
 [[/assets/grid/item-2.png|height=75px]]
 
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-2" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-2"></div>
+```
+
 [[/assets/grid/item-3.png|height=75px]]
+
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-3" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-3"></div>
+```
 
 [[/assets/grid/item-4.png|height=75px]]
 
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-4" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-4"></div>
+```
+
 [[/assets/grid/item-5.png|height=75px]]
+
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-5" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-5"></div>
+```
 
 [[/assets/grid/item-6.png|height=75px]]
 
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-6" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-6"></div>
+```
+
 [[/assets/grid/item-7.png|height=75px]]
+
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-7" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-7"></div>
+```
 
 [[/assets/grid/item-8.png|height=75px]]
 
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-8" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-8"></div>
+```
+
 [[/assets/grid/item-9.png|height=75px]]
+
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-9" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-9"></div>
+```
 
 [[/assets/grid/item-10.png|height=75px]]
 
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-10" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-10"></div>
+```
+
 [[/assets/grid/item-11.png|height=75px]]
 
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-11" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-11"></div>
+```
+
 [[/assets/grid/item-12.png|height=75px]]
+
+#### Declaration
+
+```jsx
+<OCGridItem modifiers="grid__item--m-12" />
+```
+
+#### Output
+
+```html
+<div class="oc-grid__item oc-grid__item--m-12"></div>
+```
 
 ### Default grid
 
@@ -54,11 +213,30 @@ The Open Colleges grid system is a 12 column grid. Designed to work within the b
 
 ```jsx
 <OCGrid>
-  <OCGridItem modifiers="grid__item--s-12" />
-  <OCGridItem modifiers="grid__item--s-1" />
-  <OCGridItem modifiers="grid__item--s-11" />
-  <OCGridItem modifiers="grid__item--s-2" />
-  <OCGridItem modifiers="grid__item--s-10" />
+  <OCGridItem modifiers="grid__item--m-12">12</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-1">1</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-11">11</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-2">2</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-10">10</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-3">3</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-9">9</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-4">4</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-8">8</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-5">5</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-7">7</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-6">6</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-6">6</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-7">7</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-5">5</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-8">8</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-4">4</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-9">9</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-3">3</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-10">10</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-2">2</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-11">11</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-1">1</OCGridItem>
+  <OCGridItem modifiers="grid__item--m-12">12</OCGridItem>
 </OCGrid>
 ```
 
@@ -66,11 +244,30 @@ The Open Colleges grid system is a 12 column grid. Designed to work within the b
 
 ```html
 <div class="oc-grid">
-  <div class="oc-grid__item oc-grid__item--s-12"></div>
-  <div class="oc-grid__item oc-grid__item--s-1"></div>
-  <div class="oc-grid__item oc-grid__item--s-11"></div>
-  <div class="oc-grid__item oc-grid__item--s-2"></div>
-  <div class="oc-grid__item oc-grid__item--s-10"></div>
+  <div class="oc-grid__item oc-grid__item--m-12">12</div>
+  <div class="oc-grid__item oc-grid__item--m-1">1</div>
+  <div class="oc-grid__item oc-grid__item--m-11">11</div>
+  <div class="oc-grid__item oc-grid__item--m-2">2</div>
+  <div class="oc-grid__item oc-grid__item--m-10">10</div>
+  <div class="oc-grid__item oc-grid__item--m-3">3</div>
+  <div class="oc-grid__item oc-grid__item--m-9">9</div>
+  <div class="oc-grid__item oc-grid__item--m-4">4</div>
+  <div class="oc-grid__item oc-grid__item--m-8">8</div>
+  <div class="oc-grid__item oc-grid__item--m-5">5</div>
+  <div class="oc-grid__item oc-grid__item--m-7">7</div>
+  <div class="oc-grid__item oc-grid__item--m-6">6</div>
+  <div class="oc-grid__item oc-grid__item--m-6">6</div>
+  <div class="oc-grid__item oc-grid__item--m-7">7</div>
+  <div class="oc-grid__item oc-grid__item--m-5">5</div>
+  <div class="oc-grid__item oc-grid__item--m-8">8</div>
+  <div class="oc-grid__item oc-grid__item--m-4">4</div>
+  <div class="oc-grid__item oc-grid__item--m-9">9</div>
+  <div class="oc-grid__item oc-grid__item--m-3">3</div>
+  <div class="oc-grid__item oc-grid__item--m-10">10</div>
+  <div class="oc-grid__item oc-grid__item--m-2">2</div>
+  <div class="oc-grid__item oc-grid__item--m-11">11</div>
+  <div class="oc-grid__item oc-grid__item--m-1">1</div>
+  <div class="oc-grid__item oc-grid__item--m-12">12</div>
 </div>
 ```
 
@@ -81,16 +278,14 @@ The Open Colleges grid system is a 12 column grid. Designed to work within the b
 #### Declaration
 
 ```jsx
-<OCGrid modifiers="grid--gutter-fixed">
-  <OCGridItem modifiers="grid__item--s-12" />
-</OCGrid>
+<OCGrid modifiers="grid--gutter-fixed">{/* OCGridItems */}</OCGrid>
 ```
 
 #### Output
 
 ```html
 <div class="oc-grid oc-grid--gutter-fixed">
-  <div class="oc-grid__item oc-grid__item--s-12"></div>
+  <!-- OCGridItems -->
 </div>
 ```
 
@@ -101,16 +296,14 @@ The Open Colleges grid system is a 12 column grid. Designed to work within the b
 #### Declaration
 
 ```jsx
-<OCGrid modifiers="grid--gutter-x-fixed">
-  <OCGridItem modifiers="grid__item--s-12" />
-</OCGrid>
+<OCGrid modifiers="grid--gutter-x-fixed">{/* OCGridItems */}</OCGrid>
 ```
 
 #### Output
 
 ```html
 <div class="oc-grid oc-grid--gutter-x-fixed">
-  <div class="oc-grid__item oc-grid__item--s-12"></div>
+  <!-- OCGridItems -->
 </div>
 ```
 
@@ -121,15 +314,125 @@ The Open Colleges grid system is a 12 column grid. Designed to work within the b
 #### Declaration
 
 ```jsx
-<OCGrid modifiers="grid--gutter-y-fixed">
-  <OCGridItem modifiers="grid__item--s-12" />
-</OCGrid>
+<OCGrid modifiers="grid--gutter-y-fixed">{/* OCGridItems */}</OCGrid>
 ```
 
 #### Output
 
 ```html
 <div class="oc-grid oc-grid--gutter-y-fixed">
-  <div class="oc-grid__item oc-grid__item--s-12"></div>
+  <!-- OCGridItems -->
+</div>
+```
+
+### Grid with adaptive gutters
+
+[[/assets/grid/gutter-adaptive.png|height=843px]]
+
+#### Declaration
+
+```jsx
+<OCGrid modifiers="grid--gutter-adaptive">{/* OCGridItems */}</OCGrid>
+```
+
+#### Output
+
+```html
+<div class="oc-grid oc-grid--gutter-adaptive">
+  <!-- OCGridItems -->
+</div>
+```
+
+### Grid with adaptive horizontal gutters
+
+[[/assets/grid/gutter-x-adaptive.png|height=543px]]
+
+#### Declaration
+
+```jsx
+<OCGrid modifiers="grid--gutter-x-adaptive">{/* OCGridItems */}</OCGrid>
+```
+
+#### Output
+
+```html
+<div class="oc-grid oc-grid--gutter-x-adaptive">
+  <!-- OCGridItems -->
+</div>
+```
+
+### Grid with adaptive vertical gutters
+
+[[/assets/grid/gutter-y-adaptive.png|height=843px]]
+
+#### Declaration
+
+```jsx
+<OCGrid modifiers="grid--gutter-y-adaptive">{/* OCGridItems */}</OCGrid>
+```
+
+#### Output
+
+```html
+<div class="oc-grid oc-grid--gutter-y-adaptive">
+  <!-- OCGridItems -->
+</div>
+```
+
+### Nested grids
+
+[[/assets/grid/nested.png|height=243px]]
+
+#### Declaration
+
+```jsx
+<OCGrid modifiers="grid--gutter-x-adaptive">
+  <OCGridItem modifiers="grid__item--s-12 grid__item--m-6">
+    <OCGrid modifiers="grid--gutter-fixed">
+      <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
+      <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
+      <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
+      <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>6
+    </OCGrid>
+  </OCGridItem>
+  <OCGridItem modifiers="grid__item--s-12 grid__item--m-6">
+    <OCGrid modifiers="grid--gutter-fixed">
+      <OCGridItem modifiers="grid__item--s-6">6</OCGridItem>
+      <OCGridItem modifiers="grid__item--s-6">6</OCGridItem>
+      <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
+      <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
+      <OCGridItem modifiers="grid__item--s-6 grid__item--m-4">4</OCGridItem>
+      <OCGridItem modifiers="grid__item--s-6 grid__item--m-4">4</OCGridItem>
+      <OCGridItem modifiers="grid__item--s-6 grid__item--m-4">4</OCGridItem>6
+    </OCGrid>
+  </OCGridItem>
+</OCGrid>
+```
+
+#### Output
+
+```html
+<div class="oc-grid oc-grid--gutter-x-adaptive">
+  <div class="oc-grid__item oc-grid__item--s-12 oc-grid__item--m-6">
+    <div class="oc-grid oc-grid--gutter-fixed">
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      6
+    </div>
+  </div>
+  <div class="oc-grid__item oc-grid__item--s-12 oc-grid__item--m-6">
+    <div class="oc-grid oc-grid--gutter-fixed">
+      <div class="oc-grid__item oc-grid__item--s-6">6</div>
+      <div class="oc-grid__item oc-grid__item--s-6">6</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-6 oc-grid__item--m-4">4</div>
+      <div class="oc-grid__item oc-grid__item--s-6 oc-grid__item--m-4">4</div>
+      <div class="oc-grid__item oc-grid__item--s-6 oc-grid__item--m-4">4</div>
+      6
+    </div>
+  </div>
 </div>
 ```
