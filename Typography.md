@@ -626,19 +626,232 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 [[/assets/typography/p-reversed.png|height=99px]]
 
+#### React usage
+
+```jsx
+<OCBodyCopy tag="ol">
+  <OCBodyCopy tag="li">List item</OCBodyCopy>
+</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<ol class="oc-ol">
+  <li class="oc-li">List item</li>
+</ol>
+```
+
+#### Example
+
 [[/assets/typography/li-ol-default.png|height=58px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="ol">
+  <OCBodyCopy tag="li">
+    <OCBodyCopy tag="ol">
+      <OCBodyCopy tag="li">List item</OCBodyCopy>    
+    </OCBodyCopy>    
+  </OCBodyCopy>
+</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<ol class="oc-ol">
+  <li class="oc-li">
+    <ol class="oc-ol">
+      <li class="oc-li">List item</li>
+    </ol>
+  </li>
+</ol>
+```
+
+#### Example
+
 [[/assets/typography/li-ol-child.png|height=58px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="ul">
+  <OCBodyCopy tag="li">List item</OCBodyCopy>
+</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<ul class="oc-ul">
+  <li class="oc-li">List item</li>
+</ul>
+```
+
+#### Example
+
 [[/assets/typography/li-ul-default.png|height=58px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="ul">
+  <OCBodyCopy tag="li">
+    <OCBodyCopy tag="ul">
+      <OCBodyCopy tag="li">List item</OCBodyCopy>    
+    </OCBodyCopy>    
+  </OCBodyCopy>
+</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<ul class="oc-ul">
+  <li class="oc-li">
+    <ul class="oc-ul">
+      <li class="oc-li">List item</li>
+    </ul>
+  </li>
+</ul>
+```
+
+#### Example
+
 [[/assets/typography/li-ul-child.png|height=58px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="blockquote">Block quote</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<blockquote class="oc-blockquote">Block quote</blockquote>
+```
+
+#### Example
 
 [[/assets/typography/blockquote-default.png|height=72px]]
 
+#### React usage
+
+```jsx
+<OCBodyCopy tag="pre">Preformatted</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<pre class="oc-pre">Preformatted</pre>
+```
+
+#### Example
+
 [[/assets/typography/pre-default.png|height=91px]]
 
+#### React usage
+
+```jsx
+<OCBodyCopy tag="em">Emphasis</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<em class="oc-em">Emphasis</em>
+```
+
+#### Example
+
 [[/assets/typography/em-default.png|height=61px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="kbd">Keyboard</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<kbd class="oc-kbd">Keyboard</kbd>
+```
+
+#### Example
+
 [[/assets/typography/kbd-default.png|height=58px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="mark">Mark</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<mark class="oc-mark">Mark</mark>
+```
+
+#### Example
+
 [[/assets/typography/mark-default.png|height=59px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="small">Small</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<small class="oc-small">Small</small>
+```
+
+#### Example
+
 [[/assets/typography/small-default.png|height=57px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="strong">Strong</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<strong class="oc-strong">Strong</strong>
+```
+
+#### Example
+
 [[/assets/typography/strong-default.png|height=61px]]
+
 [[/assets/typography/sub-default.png|height=62px]]
+
 [[/assets/typography/sup-default.png|height=52px]]
+
+[[/assets/typography/a-default.png|height=75px]]
+
+[[/assets/typography/abbr-default.png|height=67px]]
+
+[[/assets/typography/code-default.png|height=54px]]
+
+[[/assets/typography/code-element.png|height=54px]]
+
+[[/assets/typography/code-id.png|height=54px]]
+
+[[/assets/typography/code-class.png|height=54px]]
+
+[[/assets/typography/code-pseudo-selector.png|height=54px]]
+
+[[/assets/typography/code-string.png|height=54px]]
+
+[[/assets/typography/code-function.png|height=54px]]
