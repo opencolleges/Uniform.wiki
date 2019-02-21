@@ -299,7 +299,7 @@ By default, the grid system has no gutters to ensure that an optimal amount of s
 
 [[/assets/grid/default.png|height=543px]]
 
-### Fixed Grid
+### Fixed gutter grid
 
 The grid system can be configured to have fixed gutters in any context. The gutters can be fixed at `16px` by declaring the `grid--gutter-fixed` class on the `OCGrid` component. Alternatively, if you only require gutters on the horizontal or vertical axis, you can declare `grid--gutter-x-fixed` and `grid--gutter-y-fixed`, respectively.
 
@@ -323,7 +323,7 @@ The grid system can be configured to have fixed gutters in any context. The gutt
 
 [[/assets/grid/gutter-fixed.png|height=747px]]
 
-### Fixed horizontal grid
+### Fixed horizontal gutter grid
 
 #### React usage
 
@@ -345,7 +345,7 @@ The grid system can be configured to have fixed gutters in any context. The gutt
 
 [[/assets/grid/gutter-x-fixed.png|height=543px]]
 
-### Fixed vertical grid
+### Fixed vertical gutter grid
 
 #### React usage
 
@@ -367,7 +367,7 @@ The grid system can be configured to have fixed gutters in any context. The gutt
 
 [[/assets/grid/gutter-y-fixed.png|height=747px]]
 
-### Adaptive grid
+### Adaptive gutter grid
 
 The grid system can also support gutters that are adaptive, rather than fixed, by declaring the `grid--gutter-adaptive` class on the `OCGrid` component. The gutters will render at `16px`, `24px` and `32px` in mobile, tablet and desktop contexts, respectively. Just like the fixed grid, the adaptive grid supports horizontal or vertical gutters only, when `grid--gutter-x-adaptive` or `grid--gutter-y-adaptive` is declared on the `OCGrid` component.
 
@@ -391,7 +391,7 @@ The grid system can also support gutters that are adaptive, rather than fixed, b
 
 [[/assets/grid/gutter-adaptive.png|height=843px]]
 
-### Adaptive horizontal grid
+### Adaptive horizontal gutter grid
 
 #### React usage
 
@@ -413,7 +413,7 @@ The grid system can also support gutters that are adaptive, rather than fixed, b
 
 [[/assets/grid/gutter-x-adaptive.png|height=543px]]
 
-### Adaptive vertical grid
+### Adaptive vertical gutter grid
 
 #### React usage
 

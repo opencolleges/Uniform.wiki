@@ -31,15 +31,19 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
   rel="stylesheet"
 />
 
-<!-- font imports -->
+<!-- Open Sans font -->
 <link
   href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,700"
   rel="stylesheet"
 />
+
+<!-- Open Sans Condensed font -->
 <link
   href="https://fonts.googleapis.com/css?family=Open+Sans+Condensed:300,700"
   rel="stylesheet"
 />
+
+<!-- Inconsolata font -->
 <link
   href="https://fonts.googleapis.com/css?family=Inconsolata:700"
   rel="stylesheet"
@@ -57,38 +61,6 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 | [[/assets/typography/open-sans-condensed-light-font.png\|height=40px]] | `Open Sans Condensed` | `300 // light`   | `normal`   |
 | [[/assets/typography/open-sans-condensed-bold-font.png\|height=40px]]  | `Open Sans Condensed` | `700 // bold`    | `normal`   |
 |     [[/assets/typography/inconsolata-bold-font.png\|height=40px]]      | `Inconsolata`         | `700 // bold`    | `normal`   |
-
-### Example usage
-
-```scss
-// SCSS declarations
-.foo {
-  font-family: font(Open Sans);
-}
-.bar {
-  font-family: font(Open Sans Condensed);
-}
-.baz {
-  font-family: font(Inconsolata);
-}
-```
-
-### Font stack
-
-Below is a list of variables that contain our font stack and relevant system fallbacks:
-
-```scss
-// font stack
-$font: (
-  open-sans: 'Open Sans',
-  Helvetica,
-  sans-serif; open-sans-condensed: 'Open Sans Condensed',
-  Helvetica,
-  sans-serif; inconsolata: 'Inconsolata',
-  Consolas,
-  monospace;
-);
-```
 
 ## Typographic scale
 
@@ -180,9 +152,7 @@ $font: (
 
 ### Heading 1
 
-[[/assets/typography/h1-default.png|height=166px]]
-
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading>Heading 1</OCHeading>
@@ -194,9 +164,11 @@ $font: (
 <h1 class="oc-h1">Heading 1</h1>
 ```
 
-[[/assets/typography/h1-center.png|height=166px]]
+#### Example
 
-#### Declaration
+[[/assets/typography/h1-default.png|height=166px]]
+
+#### React usage
 
 ```jsx
 <OCHeading modifiers="h1--center">Heading 1</OCHeading>
@@ -208,9 +180,11 @@ $font: (
 <h1 class="oc-h1 oc-h1--center">Heading 1</h1>
 ```
 
-[[/assets/typography/h1-right.png|height=166px]]
+#### Example
 
-#### Declaration
+[[/assets/typography/h1-center.png|height=166px]]
+
+#### React usage
 
 ```jsx
 <OCHeading modifiers="h1--right">Heading 1</OCHeading>
@@ -222,9 +196,11 @@ $font: (
 <h1 class="oc-h1 oc-h1--right">Heading 1</h1>
 ```
 
-[[/assets/typography/h1-reversed.png|height=230px]]
+#### Example
 
-#### Declaration
+[[/assets/typography/h1-right.png|height=166px]]
+
+#### React usage
 
 ```jsx
 <OCHeading modifiers="h1--reversed">Heading 1</OCHeading>
@@ -236,11 +212,13 @@ $font: (
 <h1 class="oc-h1 oc-h1--reversed">Heading 1</h1>
 ```
 
+#### Example
+
+[[/assets/typography/h1-reversed.png|height=230px]]
+
 ### Heading 2
 
-[[/assets/typography/h2-default.png|height=150px]]
-
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={2}>Heading 2</OCHeading>
@@ -252,9 +230,13 @@ $font: (
 <h2 class="oc-h2">Heading 2</h2>
 ```
 
+#### Example
+
+[[/assets/typography/h2-default.png|height=150px]]
+
 [[/assets/typography/h2-center.png|height=150px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={2} modifiers="h2--center">
@@ -270,7 +252,7 @@ $font: (
 
 [[/assets/typography/h2-right.png|height=150px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={2} modifiers="h2--right">
@@ -286,7 +268,7 @@ $font: (
 
 [[/assets/typography/h2-reversed.png|height=214px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={2} modifiers="h2--reversed">
@@ -304,7 +286,7 @@ $font: (
 
 [[/assets/typography/h3-default.png|height=150px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={3}>Heading 3</OCHeading>
@@ -318,7 +300,7 @@ $font: (
 
 [[/assets/typography/h3-center.png|height=150px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={3} modifiers="h3--center">
@@ -334,7 +316,7 @@ $font: (
 
 [[/assets/typography/h3-right.png|height=150px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={3} modifiers="h3--right">
@@ -350,7 +332,7 @@ $font: (
 
 [[/assets/typography/h3-reversed.png|height=214px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={3} modifiers="h3--reversed">
@@ -368,7 +350,7 @@ $font: (
 
 [[/assets/typography/h4-default.png|height=134px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={4}>Heading 4</OCHeading>
@@ -382,7 +364,7 @@ $font: (
 
 [[/assets/typography/h4-center.png|height=134px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={4} modifiers="h4--center">
@@ -398,7 +380,7 @@ $font: (
 
 [[/assets/typography/h4-right.png|height=134px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={4} modifiers="h4--right">
@@ -414,7 +396,7 @@ $font: (
 
 [[/assets/typography/h4-reversed.png|height=198px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={4} modifiers="h4--reversed">
@@ -432,7 +414,7 @@ $font: (
 
 [[/assets/typography/h5-default.png|height=134px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={5}>Heading 5</OCHeading>
@@ -446,7 +428,7 @@ $font: (
 
 [[/assets/typography/h5-center.png|height=134px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={5} modifiers="h5--center">
@@ -462,7 +444,7 @@ $font: (
 
 [[/assets/typography/h5-right.png|height=134px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={5} modifiers="h5--right">
@@ -478,7 +460,7 @@ $font: (
 
 [[/assets/typography/h5-reversed.png|height=198px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={5} modifiers="h5--reversed">
@@ -496,7 +478,7 @@ $font: (
 
 [[/assets/typography/h6-default.png|height=134px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={6}>Heading 6</OCHeading>
@@ -510,7 +492,7 @@ $font: (
 
 [[/assets/typography/h6-center.png|height=134px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={6} modifiers="h6--center">
@@ -526,7 +508,7 @@ $font: (
 
 [[/assets/typography/h6-right.png|height=134px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={6} modifiers="h6--right">
@@ -542,7 +524,7 @@ $font: (
 
 [[/assets/typography/h6-reversed.png|height=198px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCHeading level={6} modifiers="h6--reversed">
