@@ -834,24 +834,178 @@ Below is the OpenSpace typographic system. All our typefaces are available throu
 
 [[/assets/typography/strong-default.png|height=61px]]
 
+#### React usage
+
+```jsx
+<OCBodyCopy tag="sub">Subscript</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<sub class="oc-sub">Subscript</sub>
+```
+
+#### Example
+
 [[/assets/typography/sub-default.png|height=62px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="sup">Superscript</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<sup class="oc-sup">Superscript</sup>
+```
+
+#### Example
 
 [[/assets/typography/sup-default.png|height=52px]]
 
+#### React usage
+
+```jsx
+<OCBodyCopy tag="a">Anchor</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<a class="oc-a">Anchor</a>
+```
+
+#### Example
+
 [[/assets/typography/a-default.png|height=75px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="abbr">Abbreviation</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<abbr class="oc-abbr">Abbreviation</abbr>
+```
+
+#### Example
 
 [[/assets/typography/abbr-default.png|height=67px]]
 
+#### React usage
+
+```jsx
+<OCBodyCopy tag="code">Code</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<code class="oc-code">Code</code>
+```
+
+#### Example
+
 [[/assets/typography/code-default.png|height=54px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="code" modifiers="code--element">code</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<code class="oc-code oc-code--element">code</code>
+```
+
+#### Example
 
 [[/assets/typography/code-element.png|height=54px]]
 
+#### React usage
+
+```jsx
+<OCBodyCopy tag="code" modifiers="code--id">#code</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<code class="oc-code oc-code--id">#code</code>
+```
+
+#### Example
+
 [[/assets/typography/code-id.png|height=54px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="code" modifiers="code--class">.code</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<code class="oc-code oc-code--class">.code</code>
+```
+
+#### Example
 
 [[/assets/typography/code-class.png|height=54px]]
 
+#### React usage
+
+```jsx
+<OCBodyCopy tag="code" modifiers="code--pseudo-selector">:code</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<code class="oc-code oc-code--pseudo-selector">:code</code>
+```
+
+#### Example
+
 [[/assets/typography/code-pseudo-selector.png|height=54px]]
 
+#### React usage
+
+```jsx
+<OCBodyCopy tag="code" modifiers="code--string">'Code'</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<code class="oc-code oc-code--string">'Code'</code>
+```
+
+#### Example
+
 [[/assets/typography/code-string.png|height=54px]]
+
+#### React usage
+
+```jsx
+<OCBodyCopy tag="code" modifiers="code--function">code()</OCBodyCopy>
+```
+
+#### Output
+
+```html
+<code class="oc-code oc-code--function">code()</code>
+```
+
+#### Example
 
 [[/assets/typography/code-function.png|height=54px]]
