@@ -12,7 +12,7 @@ To use the grid, you will need to import two components:
 - `<OCGrid />`
 - `<OCGridItem />`
 
-Below are the prop tables for both:
+The following prop tables for both components outline what arguments they are capable of handling.
 
 ## Props
 
@@ -113,7 +113,7 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 <div class="oc-grid__item oc-grid__item--m-5"></div>
 ```
 
-####Example
+#### Example
 
 [[/assets/grid/item-5.png|height=75px]]
 
@@ -231,6 +231,8 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 
 ### Default grid
 
+By default, the grid system has no gutters to ensure that an optimal amount of space is employed to display content.
+
 #### Declaration
 
 ```jsx
@@ -299,6 +301,8 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 
 ### Grid with fixed gutters
 
+The grid system can be configured to have fixed gutters in any context. The gutters can be fixed at `16px` by declaring the `grid--gutter-fixed` class on the `OCGrid` component. Alternatively, if you only require gutters on the horizontal or vertical axis, you can declare `grid--gutter-x-fixed` and `grid--gutter-y-fixed`, respectively.
+
 #### Declaration
 
 ```jsx
@@ -358,6 +362,8 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 [[/assets/grid/gutter-y-fixed.png|height=747px]]
 
 ### Grid with adaptive gutters
+
+The grid system can also support gutters that are adaptive, rather than fixed, by declaring the `grid--gutter-adaptive` class on the `OCGrid` component. The gutters will render at `16px`, `24px` and `32px` in mobile, tablet and desktop contexts, respectively. Just like the fixed grid, the adaptive grid supports horizontal or vertical gutters only, when `grid--gutter-x-adaptive` or `grid--gutter-y-adaptive` is declared on the `OCGrid` component.
 
 #### Declaration
 
