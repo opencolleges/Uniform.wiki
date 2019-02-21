@@ -299,7 +299,7 @@ By default, the grid system has no gutters to ensure that an optimal amount of s
 
 [[/assets/grid/default.png|height=543px]]
 
-### Grid with fixed gutters
+### Fixed Grid
 
 The grid system can be configured to have fixed gutters in any context. The gutters can be fixed at `16px` by declaring the `grid--gutter-fixed` class on the `OCGrid` component. Alternatively, if you only require gutters on the horizontal or vertical axis, you can declare `grid--gutter-x-fixed` and `grid--gutter-y-fixed`, respectively.
 
@@ -321,7 +321,7 @@ The grid system can be configured to have fixed gutters in any context. The gutt
 
 [[/assets/grid/gutter-fixed.png|height=747px]]
 
-### Grid with fixed horizontal gutters
+### Fixed horizontal grid
 
 #### Declaration
 
@@ -341,7 +341,7 @@ The grid system can be configured to have fixed gutters in any context. The gutt
 
 [[/assets/grid/gutter-x-fixed.png|height=543px]]
 
-### Grid with fixed vertical gutters
+### Fixed vertical grid
 
 #### Declaration
 
@@ -361,7 +361,7 @@ The grid system can be configured to have fixed gutters in any context. The gutt
 
 [[/assets/grid/gutter-y-fixed.png|height=747px]]
 
-### Grid with adaptive gutters
+### Adaptive grid
 
 The grid system can also support gutters that are adaptive, rather than fixed, by declaring the `grid--gutter-adaptive` class on the `OCGrid` component. The gutters will render at `16px`, `24px` and `32px` in mobile, tablet and desktop contexts, respectively. Just like the fixed grid, the adaptive grid supports horizontal or vertical gutters only, when `grid--gutter-x-adaptive` or `grid--gutter-y-adaptive` is declared on the `OCGrid` component.
 
@@ -383,7 +383,7 @@ The grid system can also support gutters that are adaptive, rather than fixed, b
 
 [[/assets/grid/gutter-adaptive.png|height=843px]]
 
-### Grid with adaptive horizontal gutters
+### Adaptive horizontal grid
 
 #### Declaration
 
@@ -403,7 +403,7 @@ The grid system can also support gutters that are adaptive, rather than fixed, b
 
 [[/assets/grid/gutter-x-adaptive.png|height=543px]]
 
-### Grid with adaptive vertical gutters
+### Adaptive vertical grid
 
 #### Declaration
 
@@ -423,7 +423,9 @@ The grid system can also support gutters that are adaptive, rather than fixed, b
 
 [[/assets/grid/gutter-y-adaptive.png|height=843px]]
 
-### Nested grids
+### Nested
+
+The grid system also supports nested grids, so that more complex layouts can be created when required. The following example depicts a horizontally adaptive grid with two six-column grid items, then divided into separate fixed, 12 column grids.
 
 #### Declaration
 
