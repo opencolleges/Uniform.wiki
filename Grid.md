@@ -37,192 +37,192 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 
 ### OCGridItem
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-1" />
+<OCGridItem modifiers="grid__item--m-1">1</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-1"></div>
+<div class="oc-grid__item oc-grid__item--m-1">1</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-1.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-2" />
+<OCGridItem modifiers="grid__item--m-2">2</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-2"></div>
+<div class="oc-grid__item oc-grid__item--m-2">2</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-2.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-3" />
+<OCGridItem modifiers="grid__item--m-3">3</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-3"></div>
+<div class="oc-grid__item oc-grid__item--m-3">3</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-3.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-4" />
+<OCGridItem modifiers="grid__item--m-4">4</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-4"></div>
+<div class="oc-grid__item oc-grid__item--m-4">4</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-4.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-5" />
+<OCGridItem modifiers="grid__item--m-5">5</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-5"></div>
+<div class="oc-grid__item oc-grid__item--m-5">5</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-5.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-6" />
+<OCGridItem modifiers="grid__item--m-6">6</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-6"></div>
+<div class="oc-grid__item oc-grid__item--m-6">6</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-6.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-7" />
+<OCGridItem modifiers="grid__item--m-7">7</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-7"></div>
+<div class="oc-grid__item oc-grid__item--m-7">7</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-7.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-8" />
+<OCGridItem modifiers="grid__item--m-8">8</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-8"></div>
+<div class="oc-grid__item oc-grid__item--m-8">8</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-8.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-9" />
+<OCGridItem modifiers="grid__item--m-9">9</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-9"></div>
+<div class="oc-grid__item oc-grid__item--m-9">9</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-9.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-10" />
+<OCGridItem modifiers="grid__item--m-10">10</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-10"></div>
+<div class="oc-grid__item oc-grid__item--m-10">10</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-10.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-11" />
+<OCGridItem modifiers="grid__item--m-11">11</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-11"></div>
+<div class="oc-grid__item oc-grid__item--m-11">11</div>
 ```
 
 #### Example
 
 [[/assets/grid/item-11.png|height=75px]]
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGridItem modifiers="grid__item--m-12" />
+<OCGridItem modifiers="grid__item--m-12">12</OCGridItem>
 ```
 
 #### Output
 
 ```html
-<div class="oc-grid__item oc-grid__item--m-12"></div>
+<div class="oc-grid__item oc-grid__item--m-12">12</div>
 ```
 
 #### Example
@@ -233,7 +233,7 @@ Grid items can be controlled across contexts with the use of classes. Assigning 
 
 By default, the grid system has no gutters to ensure that an optimal amount of space is employed to display content.
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCGrid>
@@ -303,10 +303,12 @@ By default, the grid system has no gutters to ensure that an optimal amount of s
 
 The grid system can be configured to have fixed gutters in any context. The gutters can be fixed at `16px` by declaring the `grid--gutter-fixed` class on the `OCGrid` component. Alternatively, if you only require gutters on the horizontal or vertical axis, you can declare `grid--gutter-x-fixed` and `grid--gutter-y-fixed`, respectively.
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGrid modifiers="grid--gutter-fixed">{/* OCGridItems */}</OCGrid>
+<OCGrid modifiers="grid--gutter-fixed">
+  {/* OCGridItems */}
+</OCGrid>
 ```
 
 #### Output
@@ -323,10 +325,12 @@ The grid system can be configured to have fixed gutters in any context. The gutt
 
 ### Fixed horizontal grid
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGrid modifiers="grid--gutter-x-fixed">{/* OCGridItems */}</OCGrid>
+<OCGrid modifiers="grid--gutter-x-fixed">
+  {/* OCGridItems */}
+</OCGrid>
 ```
 
 #### Output
@@ -343,10 +347,12 @@ The grid system can be configured to have fixed gutters in any context. The gutt
 
 ### Fixed vertical grid
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGrid modifiers="grid--gutter-y-fixed">{/* OCGridItems */}</OCGrid>
+<OCGrid modifiers="grid--gutter-y-fixed">
+  {/* OCGridItems */}
+</OCGrid>
 ```
 
 #### Output
@@ -365,10 +371,12 @@ The grid system can be configured to have fixed gutters in any context. The gutt
 
 The grid system can also support gutters that are adaptive, rather than fixed, by declaring the `grid--gutter-adaptive` class on the `OCGrid` component. The gutters will render at `16px`, `24px` and `32px` in mobile, tablet and desktop contexts, respectively. Just like the fixed grid, the adaptive grid supports horizontal or vertical gutters only, when `grid--gutter-x-adaptive` or `grid--gutter-y-adaptive` is declared on the `OCGrid` component.
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGrid modifiers="grid--gutter-adaptive">{/* OCGridItems */}</OCGrid>
+<OCGrid modifiers="grid--gutter-adaptive">
+  {/* OCGridItems */}
+</OCGrid>
 ```
 
 #### Output
@@ -385,10 +393,12 @@ The grid system can also support gutters that are adaptive, rather than fixed, b
 
 ### Adaptive horizontal grid
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGrid modifiers="grid--gutter-x-adaptive">{/* OCGridItems */}</OCGrid>
+<OCGrid modifiers="grid--gutter-x-adaptive">
+  {/* OCGridItems */}
+</OCGrid>
 ```
 
 #### Output
@@ -405,10 +415,12 @@ The grid system can also support gutters that are adaptive, rather than fixed, b
 
 ### Adaptive vertical grid
 
-#### Declaration
+#### React usage
 
 ```jsx
-<OCGrid modifiers="grid--gutter-y-adaptive">{/* OCGridItems */}</OCGrid>
+<OCGrid modifiers="grid--gutter-y-adaptive">
+  {/* OCGridItems */}
+</OCGrid>
 ```
 
 #### Output
@@ -423,31 +435,33 @@ The grid system can also support gutters that are adaptive, rather than fixed, b
 
 [[/assets/grid/gutter-y-adaptive.png|height=843px]]
 
-### Nested
+### Nested grid
 
 The grid system also supports nested grids, so that more complex layouts can be created when required. The following example depicts a horizontally adaptive grid with two six-column grid items, then divided into separate fixed, 12 column grids.
 
-#### Declaration
+#### React usage
 
 ```jsx
 <OCGrid modifiers="grid--gutter-x-adaptive">
   <OCGridItem modifiers="grid__item--s-12 grid__item--m-6">
     <OCGrid modifiers="grid--gutter-fixed">
+      6
       <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
       <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
       <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
-      <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>6
+      <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
     </OCGrid>
   </OCGridItem>
   <OCGridItem modifiers="grid__item--s-12 grid__item--m-6">
     <OCGrid modifiers="grid--gutter-fixed">
+      6
       <OCGridItem modifiers="grid__item--s-6">6</OCGridItem>
       <OCGridItem modifiers="grid__item--s-6">6</OCGridItem>
       <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
       <OCGridItem modifiers="grid__item--s-12">12</OCGridItem>
       <OCGridItem modifiers="grid__item--s-6 grid__item--m-4">4</OCGridItem>
       <OCGridItem modifiers="grid__item--s-6 grid__item--m-4">4</OCGridItem>
-      <OCGridItem modifiers="grid__item--s-6 grid__item--m-4">4</OCGridItem>6
+      <OCGridItem modifiers="grid__item--s-6 grid__item--m-4">4</OCGridItem>
     </OCGrid>
   </OCGridItem>
 </OCGrid>
@@ -459,23 +473,23 @@ The grid system also supports nested grids, so that more complex layouts can be 
 <div class="oc-grid oc-grid--gutter-x-adaptive">
   <div class="oc-grid__item oc-grid__item--s-12 oc-grid__item--m-6">
     <div class="oc-grid oc-grid--gutter-fixed">
-      <div class="oc-grid__item oc-grid__item--s-12">12</div>
-      <div class="oc-grid__item oc-grid__item--s-12">12</div>
-      <div class="oc-grid__item oc-grid__item--s-12">12</div>
-      <div class="oc-grid__item oc-grid__item--s-12">12</div>
       6
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
     </div>
   </div>
   <div class="oc-grid__item oc-grid__item--s-12 oc-grid__item--m-6">
     <div class="oc-grid oc-grid--gutter-fixed">
-      <div class="oc-grid__item oc-grid__item--s-6">6</div>
-      <div class="oc-grid__item oc-grid__item--s-6">6</div>
-      <div class="oc-grid__item oc-grid__item--s-12">12</div>
-      <div class="oc-grid__item oc-grid__item--s-12">12</div>
-      <div class="oc-grid__item oc-grid__item--s-6 oc-grid__item--m-4">4</div>
-      <div class="oc-grid__item oc-grid__item--s-6 oc-grid__item--m-4">4</div>
-      <div class="oc-grid__item oc-grid__item--s-6 oc-grid__item--m-4">4</div>
       6
+      <div class="oc-grid__item oc-grid__item--s-6">6</div>
+      <div class="oc-grid__item oc-grid__item--s-6">6</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-12">12</div>
+      <div class="oc-grid__item oc-grid__item--s-6 oc-grid__item--m-4">4</div>
+      <div class="oc-grid__item oc-grid__item--s-6 oc-grid__item--m-4">4</div>
+      <div class="oc-grid__item oc-grid__item--s-6 oc-grid__item--m-4">4</div>
     </div>
   </div>
 </div>
