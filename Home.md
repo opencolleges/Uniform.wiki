@@ -5,8 +5,6 @@
 
 # Welcome
 
-<h1>Straight HTML</h1>
-
 Welcome to the Open Colleges Style Guide Wiki!
 
 This Wiki is intended to serve as a technical reference when developing new products and features so that they adhere to the Open Colleges Style Guide.
